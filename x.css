@@ -1,0 +1,26 @@
+body{
+    background-image: url(maxresdefault\(1\).jpg);
+    background-repeat: no-repeat;
+    color: rgb(240, 246, 255);
+  
+    background-size: 500px;
+    padding: 10px; 
+}
+ ul{
+    list-style-type: katakana;
+   
+  
+ }
+ h1{
+    font-style: italic;
+    color: red;
+    margin: 8px;
+
+ }
+
+ #style{
+     -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    width: 450px;
+    height: fit-content;
+ }
